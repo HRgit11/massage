@@ -3,12 +3,84 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Массаж в Екатеринбурге. Ботанический район. Онлайн запись</title>
-<meta name="description" content="Премиум-мастер массажа Анастасия: классический, спортивный, лимфодренажный, антицеллюлитный, медовый, баночный массаж, массаж лица и детский. 40 минут — 2000 ₽. Запись: 8-904-169-25-60.">
+<title>Массаж в Екатеринбурге (Уктус) — Анастасия · от 2000 ₽</title>
+<meta name="description" content="Ручной массаж в Екатеринбурге на Уктусе (Щербакова, 82): классический, спортивный, лимфодренажный, антицеллюлитный, медовый, баночный, лица и детский. Запись: 8-904-169-25-60.">
+<meta name="robots" content="index, follow">
 <meta name="theme-color" content="#14100d">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Массаж у Анастасии">
+<meta property="og:title" content="Массаж в Екатеринбурге (Уктус) — Анастасия · от 2000 ₽">
+<meta property="og:description" content="Все виды ручного массажа на Щербакова, 82. Онлайн-выбор свободной даты и времени, запись по телефону 8-904-169-25-60.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Массаж в Екатеринбурге (Уктус) — Анастасия · от 2000 ₽">
+<meta name="twitter:description" content="Классический, спортивный, лимфодренажный, антицеллюлитный, медовый, баночный массаж, массаж лица и детский.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='26' fill='%2314100d'/%3E%3Cpath d='M50 50C30 12 8 22 14 48c3 14 24 14 36 2zM50 52C34 60 24 84 38 88c10 2 12-24 12-36z' fill='%23e0a93f'/%3E%3Cpath d='M50 50c20-38 42-28 36-2-3 14-24 14-36 2zM50 52c16 8 26 32 12 36-10 2-12-24-12-36z' fill='%23e0a93f'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Forum&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "HealthAndBeautyBusiness",
+      "name": "Массаж у Анастасии",
+      "description": "Премиум-мастер массажа Анастасия: классический, спортивный, лимфодренажный, антицеллюлитный, медовый, баночный массаж, массаж лица и детский.",
+      "telephone": "+7-904-169-25-60",
+      "priceRange": "2000-3000 RUB",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "ул. Щербакова, 82",
+        "addressLocality": "Екатеринбург",
+        "addressRegion": "Свердловская область",
+        "addressCountry": "RU"
+      },
+      "areaServed": {
+        "@type": "Place",
+        "name": "Уктус, Екатеринбург"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Как записаться?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Позвоните по номеру 8-904-169-25-60, напишите в мессенджер или выберите свободные дату и время в форме на сайте."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Есть ли детский массаж?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да, детский массаж входит в список услуг. Подробности и возраст уточняйте при записи."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Есть ли противопоказания?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Они существуют. Расскажите о самочувствии заранее, и мы вместе решим, какой массаж вам подходит."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Где вы находитесь?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Район Уктус, улица Щербакова, 82."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 <style>
 :root{
   --bg:#14100d;--surface:#1d1712;--surface2:#261e17;--line:#3a2e22;--text:#f3e9d8;--muted:#b3a58f;--gold:#e0a93f;--gold-soft:rgba(224,169,63,.14);--ink:#1a1209;--ok:#6fd3a0;--err:#ff8a8a;
@@ -323,16 +395,12 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 <div class="bar"><a class="btn" href="tel:+79041692560">Позвонить</a><a class="btn main" href="#book">Записаться</a></div>
 
 <script>
-// Один и тот же webhook n8n:
-// GET  -> возвращает свободные даты и время из Google Таблицы (колонки: Дата, Время, Время 2 ... Время 8)
-// POST -> принимает заявку в формате JSON
 const WEBHOOK_URL = "https://45.89.196.3/webhook/acb2d033-9e3e-49e9-9daf-a79849d54176";
 
 const $ = s => document.querySelector(s);
 $("#yr").textContent = new Date().getFullYear();
 addEventListener("scroll", () => $("#hd").classList.toggle("sc", scrollY > 8), { passive: true });
 
-/* данные */
 const types = [
   ["🌿","Классический","Мягкое расслабление и снятие напряжения всего тела."],
   ["🏃","Спортивный","Для тех, кто тренируется или много двигается."],
@@ -353,12 +421,10 @@ const goals = [
   ["Для ребёнка","Детский",40,"Подберём формат под возраст, уточним при записи."]
 ];
 
-/* виды массажа, бегущая строка, список в форме */
 $("#svc").innerHTML = types.map(([i,t,d]) => `<article class="sv"><b>${i}</b><h3>${t}</h3><p>${d}</p></article>`).join("");
 const tw = types.map(t => `<span>${t[1]}</span>`).join(""); $("#track").innerHTML = tw + tw;
 $("#fs").innerHTML = types.map(t => `<option>${t[1]}</option>`).join("") + "<option>Комплексный / другое</option>";
 
-/* подбор массажа */
 const gBox = $("#goals"), res = $("#res");
 gBox.innerHTML = goals.map((g,i) => `<button type="button" data-i="${i}" aria-pressed="false">${g[0]}</button>`).join("");
 function showGoal(i) {
@@ -376,17 +442,14 @@ function toForm(type, dur) {
 res.onclick = e => { const b = e.target.closest("[data-pick]"); if (b) { const g = goals[+b.dataset.pick]; toForm(g[1], g[2]); } };
 document.querySelectorAll(".pr .btn").forEach(b => b.onclick = () => toForm(null, b.dataset.d));
 
-/* итоговая цена */
 function upd() { $("#tot").textContent = price[$("#fd").value] + " ₽"; }
 $("#fd").addEventListener("change", upd); upd();
 
-/* «вдох / выдох» */
 const say = $("#say"); let inh = true;
 setInterval(() => { say.style.opacity = 0; setTimeout(() => { inh = !inh; say.textContent = inh ? "вдох" : "выдох"; say.style.opacity = 1; }, 500); }, 4000);
 
-/* загрузка актуальных дат и времени через GET */
 const fdate = $("#fdate"), ftime = $("#ftime"), slotStatus = $("#slotStatus");
-let scheduleMap = {}; // { "20.12.2026": ["10:00", "12:00", ...] }
+let scheduleMap = {};
 
 function normalizeDate(v) {
   const s = String(v ?? "").trim();
@@ -409,12 +472,10 @@ function parseSchedule(raw) {
   const map = {};
   for (const row of rows) {
     if (!row || typeof row !== "object") continue;
-    // ищем ключ с датой
     const dateKey = Object.keys(row).find(k => /дата|date/i.test(k));
     const dateVal = dateKey ? normalizeDate(row[dateKey]) : "";
     if (!dateVal) continue;
 
-    // собираем все колонки "Время", "Время 2" ... "Время 8" (и "time")
     const times = [];
     for (const [k, val] of Object.entries(row)) {
       if (k === dateKey) continue;
@@ -498,7 +559,6 @@ fdate.addEventListener("change", () => {
 
 loadSchedule();
 
-/* маска телефона */
 const phone = document.querySelector("[name=phone]");
 function fmt(v) {
   let d = v.replace(/\D/g, ""); if (!d) return "";
@@ -509,13 +569,12 @@ function fmt(v) {
 }
 phone.addEventListener("input", () => { phone.value = fmt(phone.value); phone.classList.remove("bad"); });
 
-/* отправка заявки */
 const form = $("#form"), msg = $("#msg");
 const show = (t, k) => { msg.className = "msg " + k; msg.textContent = t; };
 form.addEventListener("submit", async e => {
   e.preventDefault();
   const d = new FormData(form);
-  if (d.get("website")) return; // защита от спам-ботов
+  if (d.get("website")) return;
   const name = d.get("name").trim(), digits = d.get("phone").replace(/\D/g, "");
   const date = fdate.value, time = ftime.value;
   if (!name) return show("Напишите, как к вам обращаться.", "err");
